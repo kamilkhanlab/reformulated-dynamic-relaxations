@@ -13,13 +13,13 @@ $$
 \qquad \mathbf{x}(t_0,\mathbf{p}) = \mathbf{x}_0(\mathbf{p}).
 $$
 
-This new method applies Tsoukalas and Mitsos's convex relaxation rule for composite functions *(J. Glob. Optim., 59(2-3):633-662, 2014)* in a new way, using any continuous convex relaxation $g^{cv}$ of the cost function $g$, and any state relaxations $\mathbf{x}^{cv/cc}$ of the ODE solution $\mathbf{x}$:
+This new method applies [Tsoukalas and Mitsos's convex relaxation rule](https://doi.org/10.1016/j.dche.2023.100097) for composite functions in a new way, using any continuous convex relaxation $g^{cv}$ of the cost function $g$, and any state relaxations $\mathbf{x}^{cv/cc}$ of the ODE solution $\mathbf{x}$:
 
 $$
-J^L := \min_{\mathbf{p}\in P, \mathbf{\xi}} g^{cv}(\mathbf{p},\mathbf{\xi}),
-\qquad\text{subject to}\qquad
+J^L := \min_{\mathbf{p}\in P, \mathbf{y}\in\mathbb{R}^n} g^{cv}(\mathbf{p},\mathbf{y}),
+\qquad\text{subject to:}\qquad
 \mathbf{x}^{cv}(t_f,\mathbf{p})
-\leq \mathbf{\xi}
+\leq \mathbf{y}
 \leq \mathbf{x}^{cc}(t_f,\mathbf{p}).
 $$
 
