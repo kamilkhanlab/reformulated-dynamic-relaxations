@@ -23,7 +23,8 @@ J^L := \min_{\mathbf{p}\in P, \mathbf{y}\in\mathbb{R}^n} g^{cv}(\mathbf{p},\math
 \leq \mathbf{x}^{cc}(t_f,\mathbf{p}).
 $$
 
-This implementation was developed by Steven Chui in Julia. This repository is tied to the accompanying article, and will not be updated except for bug fixes.
+This implementation was developed by Steven Chui in Julia. This repository is tied to the accompanying article, and will not be updated except for bug fixes. This work was supported by the
+Natural Sciences and Engineering Research Council of Canada (NSERC) under Grant RGPIN-2017-05944.
 
 ## Examples
 
