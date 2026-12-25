@@ -6,7 +6,7 @@ $$
 \min_{\mathbf{p}\in P} g(\mathbf{p},\mathbf{x}(t_f,\mathbf{p})),
 $$
 
-where $P\subset\mathbb{R}^m$ is an interval, and \mathbf{x}$ solves the parametric ordinary differential equation:
+where $P\subset\mathbb{R}^m$ is an interval, and $\mathbf{x}$ solves the parametric ordinary differential equation:
 
 $$
 \dot{\mathbf{x}} = \mathbf{f}(t,\mathbf{p},\mathbf{x}),
